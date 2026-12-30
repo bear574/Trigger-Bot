@@ -25,7 +25,7 @@
 
 ```bash
 pip install numpy mss pynput pygame
-python trigger_fast.py
+python trigger.py
 ```
 
 **Платформа:** Windows 10 / Windows 11
